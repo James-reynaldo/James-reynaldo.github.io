@@ -84,6 +84,7 @@
   .body{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
   figure{margin:16px 0 0}
   figure img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+  figure video{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#000}
   figcaption{font-size:13px;color:var(--muted);margin-top:6px}
   .figs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   @media(max-width:760px){.figs{grid-template-columns:1fr}}
@@ -341,6 +342,7 @@
             <li>Collision checking as a ROS 2 service on the MuJoCo model, with custom service definitions for planning and for toggling cube contacts.</li>
             <li>Task state machine (setup, grasp, pre-place, place, retreat, idle) that places the cube in the lower or upper compartment on request.</li>
           </ul>
+          <figure><video src="img/panda-cabinet-demo.mp4" controls muted loop playsinline preload="metadata" aria-label="The Panda arm picks up a cube and places it in the cabinet"></video><figcaption>Demo in simulation: the arm grasps the cube and places it in the lower compartment (22 s).</figcaption></figure>
           <p>The cube pose is read from the simulator; there is no perception stack yet.</p>
           <p><a href="https://github.com/James-reynaldo/panda_cabinet_placement">Code on GitHub →</a></p>
           <div class="tags"><span class="tag">ROS 2</span><span class="tag">C++</span><span class="tag">Python</span><span class="tag">OMPL</span><span class="tag">MuJoCo</span><span class="tag">robosuite</span></div>
