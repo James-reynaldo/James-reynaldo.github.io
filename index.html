@@ -144,13 +144,13 @@
     <div class="two">
       <div>
         <p>My path runs one layer up at a time while keeping the layer below in my hands. I built a motor from 3D-printed parts in my bachelor thesis, wrote closed-loop stepper-motor firmware and a Python operator program for a wind-tunnel probe, automated a photonic chip test station at Fraunhofer HHI, and now work on state estimation and adaptive robot behaviour in my master's thesis.</p>
-        <p>I like checking results from more than one direction. In my bachelor thesis, finite-element simulation, an analytic model and load tests agreed on the motor torque; in my master's thesis I swept 56 parameters before trusting any conclusion.</p>
+        <p>I like checking results from more than one direction. In my bachelor thesis, finite-element simulation, an analytic model and load tests agreed on the motor torque; in my master's thesis I base every conclusion on a sensitivity analysis in simulation.</p>
       </div>
       <div>
         <div class="stats">
           <div class="stat"><b>3½+ yrs</b><span>at Fraunhofer HHI alongside study</span></div>
           <div class="stat"><b>1.3</b><span>B.Eng. with distinction, Best Graduate</span></div>
-          <div class="stat"><b>81 paths</b><span>9×9 MMI measured semi-automatically in ~1.5 h</span></div>
+          <div class="stat"><b>2 lasers</b><span>EXFO and Agilent drivers adapted for the automated test station</span></div>
           <div class="stat"><b>1.0</b><span>AI &amp; Robotics Lab (ball-catching robot)</span></div>
         </div>
       </div>
@@ -208,14 +208,14 @@
       <details class="card">
         <summary>
           <div class="cat">Test automation · Fraunhofer HHI</div>
-          <h3>Semi-automatic photonic chip test station</h3>
+          <h3>Automated photonic chip test station</h3>
           <p class="one">Fiber alignment, laser sweeps and power readings chained into one Python measurement sequence.</p>
           <span class="more"><span class="o">Read more →</span><span class="c">Close ↑</span></span>
         </summary>
         <div class="body">
           <p>Measuring a photonic chip means coupling light into waveguides a few micrometres wide, again and again, for every input and output. I integrated Thorlabs stepper stages (coarse positioning) and NanoTrak controllers (fine alignment) into SweepMe! sequences, and adapted drivers for an EXFO T100 tunable laser with CTP10 and an Agilent laser for wavelength sweeps and power readings.</p>
           <ul class="dots">
-            <li>A full 9×9 MMI, all 81 input–output paths, now runs in about 1.5 hours; the software asks the operator for input only when needed.</li>
+            <li>Motion GUI (PyQt) that moves the linear axis with the fiber to chosen coordinates, now taught to new students as a standard skill, plus an operator dashboard that the student group uses as the standard tool.</li>
             <li>Results are saved as JSON in the group's consistent data format.</li>
             <li>Also: PyVISA drivers and measurement sequences for optical isolators.</li>
           </ul>
@@ -227,16 +227,14 @@
         <summary>
           <div class="cat">Research · Master's thesis</div>
           <h3>Parameter robustness of adaptive robot behaviour</h3>
-          <p class="one">56 parameters × 5 levels × 4 scenarios: which parameters actually decide whether a robot succeeds?</p>
+          <p class="one">Which parameters actually decide whether a robot succeeds? An engineering paradigm for setting them, based on sensitivity analysis.</p>
           <span class="more"><span class="o">Read more →</span><span class="c">Close ↑</span></span>
         </summary>
         <div class="body">
           <p>Robotics and Biology Laboratory, TU Berlin (advisors Prof. Dr. Oliver Brock, Vito Mengers), planned submission January 2027. AICON produces behaviour by linking EKF-based state estimators through differentiable interconnections, with gradients computed in PyTorch.</p>
           <ul class="dots">
-            <li>Built a sensitivity and ANOVA interaction pipeline and swept 56 parameters at 5 levels on a simulated Franka Panda drawer-opening task in MuJoCo (10 trials per configuration).</li>
-            <li>Scenarios: nominal, 10× sensor noise, random external disturbances and a 0.5 m wrong prior.</li>
-            <li>Finding: sensitivity is sparse; a few geometry-dependent thresholds dominate, and uncertainty thresholds must be tuned together with estimator noise parameters.</li>
-            <li>Under high noise, the filter's represented uncertainty shrinks without the estimate becoming more accurate.</li>
+            <li>Developed an engineering paradigm for setting the AICON parameters, based on a sensitivity analysis (the main contribution) and ANOVA interaction analysis.</li>
+            <li>Evaluated in a MuJoCo simulation of a Franka Panda, using Python and PyTorch.</li>
           </ul>
           <div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">MuJoCo</span><span class="tag">EKF</span><span class="tag">ANOVA</span></div>
         </div>
