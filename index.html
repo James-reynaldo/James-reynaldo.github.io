@@ -333,12 +333,19 @@
         <summary>
           <div class="cat">Robotics · Personal project</div>
           <h3>Robot manipulation with ROS 2</h3>
-          <p class="one">Franka Panda object placement with OMPL RRT-Connect in C++ and custom collision-monitoring services.</p>
+          <p class="one">A Franka Panda picks a cube and places it in a cabinet compartment: C++ motion planning with OMPL RRT-Connect, a collision-checking service and a task state machine.</p>
           <span class="more"><span class="o">Read more →</span><span class="c">Close ↑</span></span>
         </summary>
         <div class="body">
-          <p>A ROS 2 framework in Robosuite/MuJoCo that places objects inside a cabinet using inverse kinematics and robot-state feedback, with OMPL's RRT-Connect for collision-free planning and real-time collision monitoring through custom ROS 2 services.</p>
-          <div class="tags"><span class="tag">ROS 2</span><span class="tag">C++</span><span class="tag">OMPL</span><span class="tag">MuJoCo</span></div>
+          <p>A ROS 2 manipulation stack for a Franka Panda in robosuite/MuJoCo, split into four nodes so that simulation, task sequencing, collision checking and motion planning can each be tested on their own.</p>
+          <ul class="dots">
+            <li>Motion planner in C++: analytic inverse kinematics with OMPL RRT-Connect in joint space, time-parameterised so that both velocity and acceleration stay bounded.</li>
+            <li>Collision checking as a ROS 2 service on the MuJoCo model, with custom service definitions for planning and for toggling cube contacts.</li>
+            <li>Task state machine (setup, grasp, pre-place, place, retreat, idle) that places the cube in the lower or upper compartment on request.</li>
+          </ul>
+          <p>The cube pose is read from the simulator; there is no perception stack yet.</p>
+          <p><a href="https://github.com/James-reynaldo/panda_cabinet_placement">Code on GitHub →</a></p>
+          <div class="tags"><span class="tag">ROS 2</span><span class="tag">C++</span><span class="tag">Python</span><span class="tag">OMPL</span><span class="tag">MuJoCo</span><span class="tag">robosuite</span></div>
         </div>
       </details>
 
